@@ -1,6 +1,0 @@
-"saya sedang mempelajari tipe data Array pada mata kuliah Struktur Data, coba jelaskan algoritma ketika saya ingin memasukkan data"
-"misal kapasitas Array = 10 bagaimana cara menambah,menghapus, dan datanya tidak da yang hilang"
-"data bisa ditambahkan di awal, akhir, sesuai posisi yang saya inginkan"
-"data bisa dihapus di blok pertama, dihapus di blok terakhir, dihapus di blok yang diinginkan, dihapus sesuai input dan data pertama yang ditemukan itu yang dihapus"
-"coba berikan contoh logikanya dalam java dan python tanpa menggunakan library"
-"oke, selanjutnya bantu saya menyesuaikan logika tersebut agar bisa menyimpan objek Mahasiswa dengan NIM dan Nama"
